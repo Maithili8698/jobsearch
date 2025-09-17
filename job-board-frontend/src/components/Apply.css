@@ -1,0 +1,16 @@
+
+.apply-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+.apply-form-wrapper {
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem;
+  background: var(--card-background);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}

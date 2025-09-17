@@ -1,0 +1,76 @@
+.job-list-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.hero-section {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: var(--card-background);
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.hero-section h2 {
+  font-size: 2.5rem;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.hero-section p {
+  font-size: 1.1rem;
+  color: var(--secondary-text-color);
+  margin-bottom: 1.5rem;
+}
+
+.search-bar {
+  width: 100%;
+  max-width: 500px;
+  padding: 1rem;
+  font-size: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.job-listings {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.job-card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-left: 5px solid var(--primary-blue);
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.job-card-header h3 a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-size: 1.3rem;
+}
+
+.job-card-header h3 a:hover {
+  color: var(--primary-blue);
+}
+
+.job-company {
+  color: var(--secondary-text-color);
+  margin-top: 0.25rem;
+}
+
+.job-card-footer {
+  margin-top: 1rem;
+  color: var(--primary-blue);
+  font-weight: bold;
+}

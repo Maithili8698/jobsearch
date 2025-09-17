@@ -1,0 +1,147 @@
+.home-page {
+  width: 100%;
+  padding: 1rem;
+  background-color: #f0f6ff;
+  border-radius: 12px;
+}
+
+
+.hero-section-home {
+  position: relative;
+  text-align: center;
+  padding: 6rem 1rem;
+  color: white;
+  background: linear-gradient(rgba(0, 38, 84, 0.7), rgba(0, 38, 84, 0.7)), url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=2070') no-repeat center center/cover;
+  border-radius: 12px;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-button {
+  background-color: var(--primary-blue);
+  color: white;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.cta-button:hover {
+  background-color: var(--dark-blue);
+  transform: scale(1.05);
+}
+
+.features-section {
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.features-section h2,
+.companies-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: var(--card-background);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.feature-card h3 {
+  color: var(--primary-blue);
+  font-size: 1.5rem;
+}
+
+.feature-icon {
+  font-size: 3rem;
+  line-height: 1;
+  padding: 1.5rem;
+  background-color: var(--light-blue);
+  color: var(--primary-blue);
+  border-radius: 50%;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+/* --- UPDATED: Companies Section Styles --- */
+.companies-section {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.company-scroller {
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, hsl(0 0% 0% / 0), hsl(0 0% 0% / 1) 20%, hsl(0 0% 0% / 1) 80%, hsl(0 0% 0% / 0));
+  mask-image: linear-gradient(to right, hsl(0 0% 0% / 0), hsl(0 0% 0% / 1) 20%, hsl(0 0% 0% / 1) 80%, hsl(0 0% 0% / 0));
+}
+
+.scroller-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 40s linear infinite;
+}
+
+/* Styling for the logo container */
+.company-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 200px;
+  margin: 0 2rem;
+  min-height: 100px;
+}
+
+/* Styling for the company name */
+.company-logo h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #a0a0a0;
+  margin: 0 0 0.5rem 0;
+  transition: color 0.3s ease;
+}
+
+/* Styling for the SVG element */
+.company-logo svg {
+  height: 40px;
+  fill: #a0a0a0;
+  transition: fill 0.3s ease;
+}
+
+/* On hover, change the color of both name and logo */
+.company-logo:hover h3,
+.company-logo:hover svg {
+  color: var(--text-color);
+  fill: var(--text-color);
+}
+
+@keyframes scroll {
+  to {
+    transform: translateX(calc(-100% / 2));
+  }
+}

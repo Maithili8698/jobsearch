@@ -1,0 +1,19 @@
+.profile-page-container {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.profile-form-wrapper {
+  width: 100%;
+  max-width: 600px;
+  padding: 2rem;
+  background: var(--card-background);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.profile-form-wrapper h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}

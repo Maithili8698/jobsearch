@@ -1,0 +1,42 @@
+.job-detail-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: var(--card-background);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  color: var(--primary-blue);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+.job-detail-header h2 {
+  margin: 0;
+  font-size: 2.2rem;
+  color: var(--text-color);
+}
+
+.job-detail-header h3 {
+  margin: 0.5rem 0 1.5rem 0;
+  font-size: 1.3rem;
+  font-weight: normal;
+  color: var(--secondary-text-color);
+}
+
+.job-description {
+  line-height: 1.7;
+  color: var(--text-color);
+  white-space: pre-wrap; 
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+}
